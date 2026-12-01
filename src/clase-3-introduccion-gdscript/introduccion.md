@@ -13,7 +13,7 @@ En este capítulo se introduce el lenguaje GDScript dentro de Godot.
 
 Se trabajarán conceptos básicos como el uso del IDE, scripts, variables, funciones, estructuras de control, estructuras de datos y conceptos de programación orientada a objetos.
 
-![Capitulo 2 - Introducción a GDScript](../images/img-clase3/diapo1.png)
+![Capitulo 2 - Introducción a GDScript]
 
 ## ¿Qué utilizan los programadores?
 
