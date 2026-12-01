@@ -2,9 +2,9 @@
 
 La exportación Web permite ejecutar el juego directamente desde un navegador utilizando tecnologías como:
 
-- HTML5.
-- JavaScript.
-- WebAssembly.
+- HTML5
+- JavaScript
+- WebAssembly
 
 Esto facilita compartir el proyecto online o subirlo a plataformas como itch.io.
 Antes de comenzar, es necesario tener instalados los Export Templates.
