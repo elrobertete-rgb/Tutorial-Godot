@@ -1,0 +1,9 @@
+[book]
+title = "Godot"
+authors = []
+language = "es-AR"
+
+[output.html]
+site-url = "/Tutorial-Godot/"
+additional-css = ["custom.css", "theme/gdscript-godot-theme.css", "theme/carousel.css"]
+additional-js = ["custom.js", "theme/gdscript.js", "theme/carousel.js"]

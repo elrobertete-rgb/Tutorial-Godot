@@ -1,0 +1,67 @@
+/* ============================================================
+   Paleta de resaltado de sintaxis GDScript, ajustada a partir de
+   capturas reales del editor de Godot 4.6+ (tema oscuro por
+   defecto), verificada contra editor/themes/editor_theme_manager.cpp
+   del repositorio godotengine/godot.
+   ============================================================ */
+
+.language-gdscript {
+  background: #1e1e1e;
+  color: #cfcfcf;   /* texto normal: variables, nombres sin categoría */
+}
+
+/* var, func, if, elif, else, and, or, extends, return, as... */
+.language-gdscript .hljs-keyword {
+  color: #ff7085;
+}
+
+/* tipos y clases: float, String, Theme, Label, Input, ResourceLoader, void... */
+.language-gdscript .hljs-type {
+  color: #42ffc2;
+}
+
+/* true, false, null */
+.language-gdscript .hljs-literal {
+  color: #a1ffe0;
+}
+
+/* números */
+.language-gdscript .hljs-number {
+  color: #a1ffe0;
+}
+
+/* strings */
+.language-gdscript .hljs-string {
+  color: #ffeda1;
+}
+
+/* comentarios, incluye docstrings de triple comilla """ */
+.language-gdscript .hljs-comment {
+  color: #767c86;
+  font-style: italic;
+}
+
+/* llamadas a función: propias o del motor, cualquier nombre(...) */
+.language-gdscript .hljs-built_in {
+  color: #57b3ff;
+}
+
+/* nombre de función al declararla con "func" */
+.language-gdscript .hljs-function .hljs-title {
+  color: #66e5ff;
+}
+
+/* nombre de clase al declararla con "class"/"class_name" */
+.language-gdscript .hljs-class .hljs-title {
+  color: #c7ffed;
+}
+
+/* @export, @onready y demás anotaciones */
+.language-gdscript .hljs-meta {
+  color: #ffb273;
+}
+
+/* ->  :=  : */
+.language-gdscript .hljs-symbol {
+  color: #abc9ff;
+}

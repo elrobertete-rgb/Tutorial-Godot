@@ -1,0 +1,168 @@
+.imagenes-dobles {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.imagenes-dobles img {
+  width: 50%;
+  height: 350px;
+  object-fit: contain;
+}
+
+/* Imágenes del contenido */
+.content img {
+  max-width: 100%;
+  display: block;
+  margin: 20px auto;
+  cursor: zoom-in;
+}
+
+/* Modal para agrandar imágenes */
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.image-modal img {
+  max-width: 95%;
+  max-height: 95%;
+  object-fit: contain;
+  cursor: zoom-out;
+  border-radius: 6px;
+}
+
+.chapter-item.custom-collapsed > ol {
+  display: none;
+}
+
+/* ============================================================
+   Mejoras de lectura y estética (aditivas, neutrales al tema)
+   ============================================================ */
+
+/* Comodidad de lectura */
+.content {
+  line-height: 1.7;
+}
+.content p {
+  margin: 0.9em 0;
+}
+
+/* Los encabezados no quedan tapados al saltar por anclas */
+.content h1,
+.content h2,
+.content h3,
+.content h4 {
+  scroll-margin-top: 1.5rem;
+}
+
+/* Línea sutil bajo los títulos de sección */
+.content h2 {
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+/* Blockquotes como tarjetas "callout" (Objetivos / Requisitos, notas) */
+.content blockquote {
+  border-left: 4px solid #ff7085;
+  background: rgba(255, 112, 133, 0.08);
+  border-radius: 6px;
+  padding: 0.8em 1.1em;
+  margin: 1.3em 0;
+  color: inherit;
+}
+.content blockquote > :first-child {
+  margin-top: 0;
+}
+.content blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+/* Imágenes: bordes suaves, sombra y límite de alto para capturas grandes */
+.content img {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+  max-height: 75vh;
+}
+
+/* Tablas: filas alternadas y bordes más claros */
+.content table {
+  border-collapse: collapse;
+}
+.content table th,
+.content table td {
+  padding: 0.5em 0.8em;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+}
+.content table tbody tr:nth-child(even) {
+  background: rgba(128, 128, 128, 0.06);
+}
+
+/* Ancho de lectura cómodo (solo texto; imágenes, tablas y código quedan anchos) */
+.content p,
+.content li {
+  max-width: 74ch;
+}
+
+/* Pies de foto: texto en itálica suelto justo debajo de una imagen */
+.content p:has(> img:only-child) + p:has(> em:only-child) {
+  text-align: center;
+  margin-top: 0.3em;
+  font-size: 0.9em;
+  color: #888;
+}
+
+/* Enlaces con acento por tema (buen contraste en claro y oscuro) */
+html.light,
+html.rust {
+  --links: #1f6feb;
+}
+html.coal,
+html.navy,
+html.ayu {
+  --links: #57b3ff;
+}
+
+/* Índice lateral: capítulo activo con acento Godot */
+#sidebar .chapter li.chapter-item a.active {
+  color: #ff7085;
+  font-weight: 600;
+  border-left: 3px solid #ff7085;
+  padding-left: 7px;
+}
+
+/* Botón "copiar" de los bloques de código, más visible */
+.content pre > .buttons {
+  opacity: 0.45;
+  transition: opacity 0.2s ease-in-out;
+}
+.content pre:hover > .buttons {
+  opacity: 1;
+}
+
+/* Partes del índice (Fundamentos, Mecánicas, ...) colapsables */
+#sidebar .chapter > li.part-title.part-collapsible {
+  cursor: pointer;
+  user-select: none;
+}
+#sidebar .chapter > li.part-title.part-collapsible::before {
+  content: "\25BE";
+  display: inline-block;
+  width: 1em;
+  margin-right: 4px;
+  font-size: 0.8em;
+  transition: transform 0.15s ease;
+}
+#sidebar .chapter > li.part-title.part-collapsed::before {
+  transform: rotate(-90deg);
+}
+#sidebar .chapter > li.part-hidden {
+  display: none !important;
+}
