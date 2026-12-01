@@ -45,6 +45,34 @@ Si el repositorio fue creado por primera vez hay que poner los archivos del jueg
 Acordarse de subir el `.gitignore` al repositorio para que ignore extensiones de archivos que no haya que subir.
 Generalmente son archivos que se generan producto de la compilación del código fuente.
 
-Si el `.gitignore` al bajarlo tiene una extensión `.txt` pueden cambiar su nombre completo y extensión usando el comando `ren` en el Símbolo del Sistema de Windows.
+Normalmente en Godot, el `.gitignore` ya viene integrado: al crear el proyecto con la opción **Version Control Metadata: Git**, Godot genera uno básico.
 
-Normalmente en Godot, el `.gitignore` ya viene integrado.
+Si no lo tienen, o quieren uno más completo, creen un archivo llamado `.gitignore` en la raíz del proyecto (junto a `project.godot`) y peguen el siguiente contenido, basado en la [plantilla oficial de GitHub para Godot](https://github.com/github/gitignore/blob/main/Godot.gitignore):
+
+```text
+# Godot 4.2+ specific ignores
+~*.dll
+
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+*.tmp
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Export outputs
+*.exe
+# Uncomment if your project does not version PCK files as runtime dependencies.
+# *.pck
+```
