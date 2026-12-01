@@ -2,7 +2,8 @@
 
 📖 Leé el libro en: <https://sebasgb.github.io/Tutorial-Godot/>
 
-¡Hola! Soy [Seba Blanco](https://www.sebablanco.com).
+<!-- ANCHOR: bienvenida -->
+¡Hola! Soy [Seba Blanco](https://www.sebablanco.com) y dirijo el [Laboratorio de Videojuegos Experimentales](https://live-games.itch.io/) de la Universidad Abierta Interamericana.
  
 Mis estudiantes del labo querían aprender Godot y les dije: ¿por qué no hacen un tutorial?
 
@@ -15,3 +16,4 @@ Axel Gutierrez, Bryan Castillo, Dante Richetti , Gianfranco Calliera, Javier Far
 Esperamos que les guste :) 
 
 Seba
+<!-- ANCHOR_END: bienvenida -->
