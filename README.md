@@ -2,7 +2,7 @@
 
 📖 Leé el libro en: <https://sebasgb.github.io/Tutorial-Godot/>
 
-¡Hola! Soy [Seba Blanco](www.sebablanco.com).
+¡Hola! Soy [Seba Blanco](https://www.sebablanco.com).
  
 Mis estudiantes del labo querían aprender Godot y les dije: ¿por qué no hacen un tutorial?
 
